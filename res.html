@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsiveness</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="./res.css">
+</head>
+<body>
+    <header id="header">
+        <ul>
+            <li>
+                <i class="fa fa-github"></i>
+            </li>
+        </ul>
+
+
+        <ul class="tabs">
+            <li>
+                <i class="fa fa-home"></i>
+                <a href="">Home</a>
+            </li>
+            <li>
+                <i class="fa fa-question-circle"></i>
+                <a href="">About</a>
+            </li>
+            <li>
+                <i class="fa fa-cog"></i>
+                <a href="">Skills</a>
+            </li>
+            <li>
+                <i class="fa fa-database"></i>
+                <a href="">Projects</a>
+            </li>
+            <li>
+                <i class="fa fa-phone"></i>
+                <a href="">Contact me</a>
+            </li>
+        </ul>
+
+        <ul class="bars">
+            <li>
+                <i class="fa fa-bars" id="bars" onclick="navToggler();"></i>
+            </li>
+        </ul>
+    </header>
+
+    <nav id="nav">
+        <ul class="ul-nav">
+            <li>
+                <a href="">Home</a>
+            </li>
+            <li>
+                <a href="">About</a>
+            </li>
+            <li>
+                <a href="">Skills</a>
+            </li>
+            <li>
+                <a href="">Projects</a>
+            </li>
+            <li>
+                <a href="">Contact me</a>
+            </li>
+        </ul>
+        <ul>
+            <li>
+                <i class="fa fa-close" onclick="navTogglerClose()"></i>
+            </li>
+        </ul>
+    </nav>
+
+
+    <script>
+        //function navTogglerOpen(){
+        //    document.getElementById('nav').style = 'display: block;';
+        //}
+        //function navTogglerClose(){
+        //    document.getElementById('nav').style = 'display: none;';
+        //}
+        function navToggler(){
+            document.getElementById('nav').classList.toggle("show");
+        }
+    </script>
+</body>
+</html>
+    </script>
+</body>
+</html>
